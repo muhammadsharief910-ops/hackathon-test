@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rent It | Lend & Borrow</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/common.css">
+</head>
+
+<body class="theme-lend">
+
+    <header class="navbar">
+        <div class="logo" onclick="openPage('index.html')">RENT IT</div>
+        <nav class="nav-links">
+            <a href="#">Dashboard</a>
+            <a href="#">Profile</a>
+            <a href="#">Support</a>
+        </nav>
+    </header>
+
+    <div class="sub-header">
+        <h2>Available for Lending</h2>
+        <div style="display: flex; gap: 10px;">
+            <button class="action-btn secondary" id="openNeedBtn" style="background-color: #ff9800;">
+                <i class="fas fa-hand-holding-usd"></i> NEED (Borrow Request)
+            </button>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div class="item-grid">
+            <div class="item-card" data-name="Scientific Calculator" data-price="$5 / day">
+                <div class="item-image-placeholder" style="background-color: #fce4ec; color: #ad1457;"><i
+                        class="fas fa-calculator"></i></div>
+                <div class="item-details">
+                    <h3>Scientific Calculator</h3>
+                    <p>Engineering & Maths</p>
+                    <div class="item-price">$5 / day</div>
+                </div>
+            </div>
+            <div class="item-card" data-name="Python Textbook" data-price="$10 / week">
+                <div class="item-image-placeholder" style="background-color: #e3f2fd; color: #1976d2;"><i
+                        class="fas fa-book"></i></div>
+                <div class="item-details">
+                    <h3>Python Textbook</h3>
+                    <p>Computer Science</p>
+                    <div class="item-price">$10 / week</div>
+                </div>
+            </div>
+            <div class="item-card" data-name="Powerbank" data-price="$3 / day">
+                <div class="item-image-placeholder" style="background-color: #fffde7; color: #f9a825;"><i
+                        class="fas fa-battery-half"></i></div>
+                <div class="item-details">
+                    <h3>20,000mAh Powerbank</h3>
+                    <p>Keep devices charged</p>
+                    <div class="item-price">$3 / day</div>
+                </div>
+            </div>
+            <div class="item-card" data-name="Camera Tripod" data-price="$5 / day">
+                <div class="item-image-placeholder" style="background-color: #e8f5e9; color: #388e3c;"><i
+                        class="fas fa-camera"></i></div>
+                <div class="item-details">
+                    <h3>Camera Tripod</h3>
+                    <p>Photography use</p>
+                    <div class="item-price">$5 / day</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Item Detail Modal (Restored Complex Structure) -->
+    <div class="modal-overlay" id="itemDetailModal">
+        <div class="modal-content">
+            <button class="close-btn" id="closeModalBtn">&times;</button>
+            <div class="modal-grid">
+                <div class="modal-main-detail">
+                    <div class="modal-image-placeholder">
+                        <i class="fas fa-image fa-5x"></i>
+                    </div>
+                    <div class="modal-description">
+                        <h3 id="modalItemName">Item Name Placeholder</h3>
+                        <p class="modal-price-tag" id="modalItemPrice">$5 <span>/ day</span></p>
+                        <p class="modal-full-description">
+                            This is a placeholder for the full, detailed description of the item. It would include
+                            specifics like model number, condition, ideal use case, and any terms of lending (e.g.,
+                            return policy, required collateral).
+                        </p>
+                    </div>
+                </div>
+
+                <div class="modal-side-info">
+                    <h4>Lender Information</h4>
+                    <div class="lender-profile">
+                        <div class="avatar-placeholder">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="lender-details">
+                            <p class="lender-name">Alex M.</p>
+                            <p class="lender-location"><i class="fas fa-map-marker-alt"></i> On Campus</p>
+                            <p class="lender-rating"><i class="fas fa-star"></i> 4.8 (12 rentals)</p>
+                        </div>
+                    </div>
+                    <button class="chat-btn">
+                        <i class="fas fa-comment-dots"></i> Chat with Lender
+                    </button>
+
+                    <div class="modal-extra-info">
+                        <h4>Rental Terms</h4>
+                        <ul>
+                            <li>Minimum Rental: 1 day</li>
+                            <li>Late Fee: $1/hour</li>
+                            <li>Security Deposit: $20</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Need Sidebar -->
+    <div class="need-sidebar" id="needSidebar">
+        <div class="loading-message">
+            <i class="fas fa-arrow-right fa-3x"></i>
+            Moving to Borrow Request Form...
+        </div>
+    </div>
+
+    <footer class="footer">
+        &copy; 2024 RENT IT. Built for students, by students.
+    </footer>
+
+    <script src="../js/common.js"></script>
+</body>
+
+</html>

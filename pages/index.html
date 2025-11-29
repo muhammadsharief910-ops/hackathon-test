@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rent It | Home</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/common.css">
+</head>
+
+<body class="theme-home">
+
+    <header class="navbar">
+        <div class="logo" onclick="openPage('index.html')">RENT IT</div>
+        <nav class="nav-links">
+            <a href="#">Dashboard</a>
+            <a href="#">Profile</a>
+            <a href="#">Support</a>
+            <!-- Login button injected by JS -->
+        </nav>
+    </header>
+
+    <div class="main-content" style="text-align: center; padding-top: 80px;">
+        <h1
+            style="font-size: 3rem; margin-bottom: 20px; color: var(--text-primary); text-transform: uppercase; letter-spacing: 3px; font-weight: 800;">
+            RENT IT</h1>
+        <p style="font-size: 1.2rem; color: var(--text-secondary); margin-bottom: 50px;">
+            Your university's dedicated hub for student resource exchange.<br>
+            Trade textbooks, electronics, and essentials effortlessly.
+        </p>
+
+        <div style="display: flex; gap: 40px; justify-content: center; flex-wrap: wrap;">
+            <!-- Lend & Borrow Card -->
+            <div class="item-card lend-borrow-box" onclick="openPage('lend.html')"
+                style="width: 350px; padding: 40px 30px; text-align: center;">
+                <div class="icon-wrapper">
+                    <i class="fas fa-exchange-alt card-icon"></i>
+                </div>
+                <h3 style="font-size: 24px; margin-bottom: 10px;">Lend & Borrow</h3>
+                <p>Short-term sharing of textbooks, tools, and equipment. Keep track of returns easily.</p>
+            </div>
+
+            <!-- Buy & Sell Card -->
+            <div class="item-card buy-sell-box" onclick="openPage('buy.html')"
+                style="width: 350px; padding: 40px 30px; text-align: center;">
+                <div class="icon-wrapper">
+                    <i class="fas fa-shopping-bag card-icon"></i>
+                </div>
+                <h3 style="font-size: 24px; margin-bottom: 10px;">Buy & Sell</h3>
+                <p>Permanent exchange for furniture, electronics, and long-term items. List securely.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        &copy; 2024 RENT IT. Built for students, by students.
+    </footer>
+
+    <script src="../js/common.js"></script>
+</body>
+
+</html>
